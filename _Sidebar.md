@@ -5,4 +5,4 @@
 * [[Event Reports]] [:pencil:](https://github.com/tanihiroone/notes/wiki/Event-Reports/_edit)
 * [[Tips]] [:pencil:](https://github.com/tanihiroone/notes/wiki/Tips/_edit)
 * [[Problems]] [:pencil:](https://github.com/tanihiroone/notes/wiki/Problems/_edit)
-* [[Impression of GitHub Wiki]] [:pencil:](https://github.com/tanihiroone/notes/wiki/Impression-of-GitHub-Wiki/_edit)
+* [[Notes]] [:pencil:](https://github.com/tanihiroone/notes/wiki/Notes/_edit)
