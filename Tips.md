@@ -2,5 +2,4 @@
 * デザイン
 * ブレスト
 
-# WebDevelopment
-* [[Express]][:pencil:](https://github.com/tanihiroone/notes/wiki/Express/_edit)
+# [[WebDevelopment]][:pencil:](https://github.com/tanihiroone/notes/wiki/WebDevelopment/_edit)
